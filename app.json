@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "studyflow",
+    "slug": "studyflow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    
+    // Đảm bảo "web" có trong danh sách nền tảng
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    
+    // ... (các cài đặt khác của bạn) ...
+
+    "web": {
+      "favicon": "./assets/favicon.png",
+      
+      // *** THÊM DÒNG NÀY ĐỂ SỬA LỖI ***
+      "bundler": "webpack"
+    },
+
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "app"
+  }
+}
